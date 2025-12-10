@@ -11,4 +11,4 @@ COPY . /app
 
 EXPOSE 5000
 # Run gunicorn pointing to backend.app:app
-CMD ["gunicorn","-w","2","-b","0.0.0.0:5000","backend.app:app"]
+CMD ["gunicorn","-w","2","-b","0.0.0.0:5000","--chdir","/app","backend.app:app"]
